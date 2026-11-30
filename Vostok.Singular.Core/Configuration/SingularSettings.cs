@@ -73,6 +73,12 @@ namespace Vostok.Singular.Core.Configuration
 
             public TimeSpan? TcpKeepAliveInterval;
 
+            public bool TcpKeepAliveEnabled = true;
+
+            public TimeSpan HalfCloseDrainTimeout = TimeSpan.FromSeconds(30);
+
+            public TimeSpan IdleTimeout = TimeSpan.Zero;
+
             public double LocalDatacenterBoostModifier = 3.0d;
 
             public double LocalDatacenterBoostMinWeight = 0.75d;
@@ -351,10 +357,6 @@ namespace Vostok.Singular.Core.Configuration
             public TimeSpan RetryDelayMaximumValue = TimeSpan.FromSeconds(5);
 
             public bool ValidateHttpMethod = true;
-
-            public bool PreserveOriginalUri = true;
-
-            public bool LogNonAsciiRequestUrls = true;
 
             public List<int> AdditionalAcceptedCodes = new List<int>
             {
